@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Resume Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE 1: UPLOAD -->
+<div id="uploadPage" class="page active">
+  <div class="card">
+    <h1>Resume Analyzer</h1>
+
+    <form id="uploadForm">
+      <input type="file" name="resume" required />
+      <textarea name="jobDesc" placeholder="Paste job description (optional)"></textarea>
+      <button type="submit">Analyze Resume</button>
+    </form>
+  </div>
+</div>
+
+<!-- PAGE 2: RESULT -->
+<div id="resultPage" class="page">
+  <div class="card">
+    <h1>Analysis Result</h1>
+
+    <div id="resultContent"></div>
+    <button class="back-btn" onclick="goBack()">Back</button>
+  </div>
+</div>
+
+<div id="loading" class="loading-overlay">
+  <div class="spinner"></div>
+  <div class="loading-text">Analyzing your resume...</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
